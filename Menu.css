@@ -113,11 +113,9 @@ body {
 }
 
 footer {
+    background-color: rgb(109, 76, 65);
+    color: rgb(239, 235, 233);
     text-align: center;
-    padding: 15px;
-    margin-top: 60px;
-    background-color: #edd9c6;
-    color: #532302;
-    border-top: 2px solid #460511;
-    font-size: 14px;
+    padding: 8px;
+    margin-top: 30px;
 }

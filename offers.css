@@ -81,9 +81,8 @@ caption {
     letter-spacing: 5px;
 }
 
-th,
-td {
-    border: 1px solid rgb(161, 136, 127);
+th,td {
+    border: 3px solid rgb(161, 136, 127);
     padding: 12px;
 }
 
@@ -110,7 +109,7 @@ tfoot {
     width: 150px;
     height: 110px;
     border-style: solid;
-    border-width: 3px;
+    border-width: 5px;
     border-color: rgb(215, 168, 110);
     padding: 4px;
     margin: 4px;
@@ -119,7 +118,7 @@ tfoot {
 
 .terms-list {
     list-style-type: square;
-    list-style-position: inside;
+    list-style-position:inside;
     line-height: 170%;
 }
 
@@ -129,7 +128,7 @@ tfoot {
 }
 
 footer {
-    background-color: rgb(109, 76, 65);
+    background-color: rgb(63, 30, 13);
     color:rgb(239, 235, 233);
     text-align: center;
     padding: 8px;
