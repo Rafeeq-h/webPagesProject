@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f5ef;
+    color: #33251d;
+}
+
+header {
+    background: #38271f;
+    color: white;
+    padding: 22px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+nav {
+    background: #594235;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: #e9dfd1;
+}
+
+.hero h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+    color: #593c2d;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.container {
+    padding: 40px 22px;
+    text-align: center;
+}
+
+.container h2 {
+    color: #694833;
+    margin-bottom: 20px;
+}
+
+.container p {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 280px;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+.card h3 {
+    color: #81583e;
+    margin-bottom: 12px;
+}
+
+footer {
+    background: #38271f;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+.coffee-image {
+    width: 90%;
+    max-width: 400px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 20px auto;
+}
+
+.card {
+    transition: 0.3s;
+    border: 1px solid #eee2d5;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+footer {
+    background-color: #945732;
+    color: #ffffff;
+    text-align: center;
+    padding: 8px;
+    margin-top: 30px;
+}

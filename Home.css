@@ -1,0 +1,167 @@
+
+body {
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.header {
+    background-color: rgba(255, 228, 196, 0.45);
+    border: 2px solid brown;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.header {
+    background-color: rgba(255, 228, 196, 0.45);
+    border: 2px solid brown;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+}
+
+.header h1 {
+    text-align: center;
+}
+
+
+nav {
+    background-color: bisque;
+    padding: 10px;
+    text-align: center;
+    margin-top: 10px;
+    border: 2px solid brown;
+    border-radius: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: brown;
+    margin: 20px;
+    font-size: 20px;
+}
+
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px;
+    background-color: rgba(255, 240, 220, 0.45);
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.home-text {
+    width: 55%;
+}
+
+.home h1 {
+    color: brown;
+    font-size: 40px;
+}
+
+.home p {
+    margin: 15px;
+    font-size: 22px;
+    color: brown;
+}
+
+.home ul {
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.home li {
+    margin: 15px;
+    font-size: 18px;
+}
+
+.home a {
+    color: brown;
+    text-decoration: none;
+    font-size: 22px;
+}
+
+.image {
+    width: 40%;
+    text-align: center;
+}
+
+.image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+.choose {
+    text-decoration: none;
+    color: brown;
+    margin: 20px;
+    font-size: 20px;
+}
+
+
+
+.card {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 15px;
+    font-size: 14px;
+    color: #4d3f34;
+}
+
+.card div {
+    width: 220px;
+    text-align: center;
+}
+
+.card img {
+    width: 220px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.card {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 15px;
+}
+
+.card div {
+    width: 220px;
+    text-align: center;
+}
+
+.card img {
+    width: 220px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card p {
+    display: block;
+    margin: 8px 0;
+    text-align: center;
+}
+
+footer {
+    background-color: #945732;
+    color: #ffffff;
+    text-align: center;
+    padding: 8px;
+    margin-top: 30px;
+}

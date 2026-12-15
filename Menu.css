@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    font-family: Georgia, sans-serif;
+    background-color: #f6ede4;
+    color: #4a1b24;
+}
+
+.header {
+    background-color: #edd9c6;
+    padding: 15px 30px;
+    border-bottom: 2px solid #460511;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #5c361e;
+    display: inline-block;
+}
+
+.nav {
+    display: inline-block;
+    margin-left: 800px;
+}
+
+.nav a {
+    color: #5c361e;
+    text-decoration: none;
+    margin-left: 13px;
+    font-weight: bold;
+}
+
+.nav a:visited {
+    color: #5c361e;
+}
+
+.nav a:hover {
+    color: #a45a2a;
+    text-decoration: underline;
+}
+
+.container {
+    width: 85%;
+    margin: 20px auto 50px;
+}
+
+.menu-section {
+    padding-top: 25px;
+    margin-bottom: 45px;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 34px;
+    color: #710319;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #5b2501;
+    margin-bottom: 30px;
+}
+
+.divider {
+    border: 0;
+    height: 2px;
+    background-color: #edd9c6;
+    width: 70%;
+    margin: 35px auto;
+}
+
+.items-row {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    background-color: #fffaf5;
+    border: 5px solid #93520c;
+    border-radius: 10px;
+    width: 300px;
+    padding: 22px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.card img {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    margin: 5px 0;
+    color: #680619;
+}
+
+.card p {
+    font-size: 14px;
+    color: #4d3f34;
+    margin: 8px 0 12px;
+}
+
+.price {
+    font-weight: bold;
+    color: #900621;
+    font-family: Garamond, serif;
+    font-size: 17px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 60px;
+    background-color: #edd9c6;
+    color: #532302;
+    border-top: 2px solid #460511;
+    font-size: 14px;
+}
